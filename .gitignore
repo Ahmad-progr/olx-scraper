@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+saved_listings.json
+new_listings.json
+olx.html
+ads.html
